@@ -19,7 +19,7 @@
         }
     ],
     "require": {
-        "moox/core": "5.3.2",
+        "moox/core": "5.3.3",
         "spatie/pdf-to-text": "^1.5"
     },
     "autoload": {
@@ -45,7 +45,7 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require-dev": {
-        "moox/devtools": "5.3.2"
+        "moox/devtools": "5.3.3"
     },
     "config": {
         "allow-plugins": {
